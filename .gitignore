@@ -1,0 +1,28 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+*.log
+
+# Sensitive Data
+*.pem
+*.key
+*.db
+*.sqlite
+checkpoints/
+.idea/
+.vscode/
+
+# Reporting
+output/
+reports/
+*.json
